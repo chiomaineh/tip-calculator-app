@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+@import "tailwindcss";
+
+
+:root {
+  font-family: "Space Mono", monospace; 
+
+  --bgApp: hsl(173, 69%, 86%);
+  --billInput: hsl(185, 41%, 84%);
+  --nonSelect: hsl(183, 100%, 15%);
+  --resetButton: hsl(172, 61%, 24%);
+  --inActiveReset: hsl(172, 67%, 45%);
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  appearance: textfield;
+}
